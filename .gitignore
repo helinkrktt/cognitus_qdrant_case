@@ -1,0 +1,11 @@
+# Ortam
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Veri
+data/
+*.parquet
