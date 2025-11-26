@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "cognitus_qdrant_case"
+version = "0.1.0"
+description = "Qdrant Vector Database Case Study"
+authors = ["helinkrktt"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "src"}] # src klasörünü paket olarak dahil et
+
+[tool.poetry.dependencies]
+python = ">=3.11.8,<3.13" # Projeniz için kullanılan Python versiyonunu belirtir
+
+# Ana Bağımlılıklar (Kurulan Kütüphaneler)
+qdrant-client = "^1.8.0" # Qdrant istemcisi
+sentence-transformers = "^2.7.0" # Vektörleme modeli
+datasets = "^2.18.0" # HuggingFace veri seti için
+pandas = "^2.2.1" # Veri manipülasyonu için
+pyarrow = "^15.0.1" # Parquet formatı için
+loguru = "^0.7.2" # Loglama için
+pydantic = "^2.6.4" # Opsiyonel doğrulama için
+python-dotenv = "^1.0.1" # .env dosyasını okumak için
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
